@@ -1,0 +1,2 @@
+# divulgacao-lojas
+venda
